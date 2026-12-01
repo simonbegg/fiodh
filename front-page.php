@@ -1,5 +1,10 @@
 <?php
 
+/**
+ * Template Name: Front Page
+ * Description: The Theme Homepage
+ */
+
 declare(strict_types=1);
 
 use Timber\Timber;
